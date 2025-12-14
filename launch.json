@@ -1,0 +1,29 @@
+{
+  "configurations": [
+    {
+      "type": "debugpy",
+      "request": "launch",
+      "name": "Launch Flask App",
+      "program": "${workspaceFolder}/${input:programPath}",
+      "envFile": "${workspaceFolder}/.env",
+      "env": {
+        "FLASK_APP": "app/app.py",
+        "FLASK_ENV": "development"
+      },
+      "args": [
+        "run",
+        "--host=0.0.0.0",
+        "--port=50001"
+      ],
+      "jinja": true
+    }
+  ],
+  "inputs": [
+    {
+      "type": "promptString",
+      "id": "programPath",
+      "description": "Enter the relative path to the Python file to debug",
+      "default": "app/app.py"
+    }
+  ]
+}
