@@ -1,7 +1,6 @@
 # Interview Home Assignment: Third-Party Rate Limiter Service
 
 **Author:** David (Dudi) Chen  
-**Date:** 23/12/2021  
 
 ---
 
